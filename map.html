@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>The map and area elements</h1>
+
+<p>Click on the computer, the phone, or the cup of coffee to go to a new page and read more about the topic:</p>
+
+<img src="workplace.jpg" alt="Workplace" usemap="#workmap" width="400" height="379">
+
+<map name="workmap">
+  <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">
+  <area shape="rect" coords="290,172,333,250" alt="Phone" href="phone.htm">
+  <area shape="circle" coords="337,300,44" alt="Cup of coffee" href="coffee.htm">
+</map>
+
+</body>
+</html>
+
+
+<!--<img>
+
+Displays an image on the web page.
+Attributes used here:
+
+src="workplace.jpg" → The file name of the image to display.
+
+alt="Workplace" → Alternative text (if image fails to load, or for screen readers).
+
+usemap="#workmap" → Connects this image to a <map> element with the name workmap.
+ This tells the browser "this image has clickable areas defined in that map".
+
+width="400" height="379" → Defines the size of the image.
+
+7. <map> ... </map>
+
+Defines an image map (a collection of clickable areas within one image).
+
+Attribute:
+
+name="workmap" → Unique name that links to usemap="#workmap" in the <img> tag.
+✅ Must match (without the # in the map, with the # in the img).
+
+8. <area>
+
+Defines a clickable region inside the image.
+
+Attributes used here:
+
+(a) shape
+
+Specifies the shape of the clickable area.
+
+"rect" → rectangle
+
+"circle" → circle
+
+"poly" → polygon (for irregular shapes)
+
+(b) coords
+
+Coordinates (x,y values) that define the shape.
+
+For rect: x1,y1,x2,y2 (top-left and bottom-right corners)
+Example: 34,44,270,350 → Rectangle box around the computer.
+
+For circle: x,y,radius
+Example: 337,300,44 → Circle centered at (337,300) with radius 44.
+
+For poly: multiple x,y pairs.
+
+(c) alt
+
+Alternative text for the area.
+
+Example: "Computer", "Phone", "Cup of coffee".
+
+(d) href
+
+The link where the user will go if they click the area.
+
+Example: "computer.htm", "phone.htm", "coffee.htm".-->
+
+How it works together
+
+<img> shows the image (workplace.jpg).
+
+usemap="#workmap" links it to the <map> element.
+
+<map> contains multiple <area> tags, each defining a clickable zone.
+
+When user clicks a defined area (computer, phone, or coffee cup), they are redirected to the respective webpage.

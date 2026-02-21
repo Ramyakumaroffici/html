@@ -1,0 +1,22 @@
+<picture>
+  <source media="(min-width: 650px)" srcset="big-image.jpg">
+  <source media="(min-width: 465px)" srcset="medium-image.jpg">
+  <img src="small-image.jpg" alt="Responsive image">
+</picture>
+
+
+<picture>
+
+Defines multiple versions of an image for responsive design.
+
+Browser decides which image to display based on media queries (screen size).
+
+Attributes:
+
+<source media="(condition)" srcset="..."> → Sets image source for a specific condition.
+
+<img> inside <picture> → Fallback image if conditions don’t match.
+
+✅ When screen is ≥650px → big-image.jpg
+✅ When screen is ≥465px but <650px → medium-image.jpg
+✅ Otherwise → small-image.jpg

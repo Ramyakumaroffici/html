@@ -1,0 +1,24 @@
+HTML5 introduced a range of semantic elements that clearly describe their purpose in human and machine-readable language.
+ Unlike non-semantic elements, which provide no information about their content, semantic elements clearly define their content.
+
+For instance, <form>, <table>, and <article> tags clearly define the content and purpose, to the browser.
+
+Why Use Semantic HTML Tags?
+Accessibility: Semantic elements make web pages more accessible. Screen readers and other assistive
+technologies can interpret the structure and navigate the content more efficiently.
+SEO: Better structured data leads to better SEO. Search engines prioritize well-structured content that uses semantic elements correctly, as it’s easier to index.
+Maintainability: Semantic HTML helps create a logically structured document, which is easier to read and maintain.
+Semantic Elements
+Here are some of the fundamental HTML5 semantic elements that you should use to structure your web content:
+
+<article>
+<aside>
+<details>
+<figcaption>
+<figure>
+<footer>
+<header>
+<main>
+<mark>
+<nav>
+<section>
